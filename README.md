@@ -1,16 +1,20 @@
 <div align="center">
 
-# Charlie Cañada
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=34&duration=3000&pause=1000&color=A855F7&center=true&vCenter=true&width=650&lines=Charlie+Ca%C3%B1ada;Reverse+Engineer+%26+Developer;Computer+Science+%2B+AI" alt="Typing SVG" />
+</a>
 
-`Software Developer` · `Reverse Engineer` · `AI-Assisted Builder`
-
-<br>
-
-<img src="https://images.steamusercontent.com/ugc/784109908362119236/F55FFAA1DF7194B97A4A526D5CFEE1427187D779/?imw=1024&imh=576&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" alt="Serial Experiments Lain GIF" width="520" style="border-radius: 10px;" />
+`Computer Science` · `Reverse Engineer` · `AI-Assisted Builder`
 
 <br>
 
-<sub><i>"No matter where you go, everyone's connected."</i></sub>
+<img src="https://images.steamusercontent.com/ugc/784109908362119236/F55FFAA1DF7194B97A4A526D5CFEE1427187D779/?imw=1024&imh=576&ima=fit&impolicy=Letterbox&imcolor=%23000000&letterbox=true" alt="Serial Experiments Lain GIF" width="520" />
+
+<br>
+
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&duration=2500&pause=1200&color=10B981&center=true&vCenter=true&width=650&lines=EVERY+BINARY+IS+OPEN+SOURCE+IF+YOU+READ+ASM.;NO+SYMBOL+TABLE%3F+NO+PROBLEM.;STRIPPED+BINARIES+STILL+BLEED+LOGIC." alt="8-bit Reverse Engineering Quote" />
+</a>
 
 </div>
 
@@ -18,7 +22,7 @@
 
 ## About Me
 
-I am an Information Technology student and **reverse engineer** building full-stack web and mobile applications alongside low-level systems exploration. I enjoy dissecting binaries, understanding how software behaves under the hood, and using AI tools to sharpen my research, debugging, and development workflow.
+I am a **Computer Science** student and **reverse engineer** building full-stack web and mobile applications alongside low-level systems exploration. I enjoy dissecting binaries, understanding how software behaves under the hood, and using AI tools to sharpen my research, debugging, and development workflow.
 
 ---
 
