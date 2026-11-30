@@ -1,8 +1,6 @@
 <div align="center">
 
-<a href="https://git.io/typing-svg">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:a855f724,50:06b6d424,100:10b98124&height=95&section=header&text=Charlie%20Ca%C3%B1ada&fontSize=36&fontColor=ffffff&animation=fadeIn&fontAlignY=50" alt="Charlie Cañada Header" />
-</a>
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=90&section=header&text=Charlie%20Ca%C3%B1ada&fontSize=42&fontColor=ffffffdd&stroke=a855f755&strokeWidth=2&animation=twinkling&fontAlignY=55" alt="Charlie Cañada" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Reverse+Engineer+%26+Developer;Computer+Science+%2B+AI;Binary+Analysis+%26+Systems+Engineering" alt="Typing SVG" />
@@ -33,12 +31,46 @@ I am a **Computer Science** student and **reverse engineer** building full-stack
 ## Tech Stack & Core Skills
 
 ### Reverse Engineering & Low-Level Systems
+
+**Systems & Low-Level Languages**
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
-![x86 Assembly](https://img.shields.io/badge/x86_Assembly-111827?style=for-the-badge&logo=linux&logoColor=white)
+![Zig](https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=black)
+![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
+
+**Architectures & Instruction Sets**
+![x86 / x86_64](https://img.shields.io/badge/x86_%2F_x86__64-111827?style=for-the-badge&logo=intel&logoColor=white)
+![ARM / ARM64](https://img.shields.io/badge/ARM_%2F_ARM64-0091BD?style=for-the-badge&logo=arm&logoColor=white)
+![MIPS](https://img.shields.io/badge/MIPS-1E293B?style=for-the-badge&logo=microchip&logoColor=white)
+![RISC-V](https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white)
+![CIL / .NET IL](https://img.shields.io/badge/CIL_%2F_.NET_IL-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![Dalvik / Smali](https://img.shields.io/badge/Dalvik_%2F_Smali-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+
+**Binary Formats & OS Internals**
+![PE32 / PE64](https://img.shields.io/badge/PE32_%2F_PE64-0078D6?style=for-the-badge&logo=windows&logoColor=white)
+![ELF](https://img.shields.io/badge/ELF_Binaries-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Mach-O](https://img.shields.io/badge/Mach--O-18181B?style=for-the-badge&logo=apple&logoColor=white)
+![APK / DEX](https://img.shields.io/badge/APK_%2F_DEX-16A34A?style=for-the-badge&logo=android&logoColor=white)
+![Windows Internals](https://img.shields.io/badge/Windows_Internals-0F172A?style=for-the-badge&logo=windows&logoColor=38BDF8)
+![Linux Kernel](https://img.shields.io/badge/Linux_Kernel-1F2937?style=for-the-badge&logo=linux&logoColor=FCC624)
+
+**Reversing Techniques & Frameworks**
+![Static Analysis](https://img.shields.io/badge/Static_Analysis-7C3AED?style=for-the-badge)
+![Dynamic Analysis](https://img.shields.io/badge/Dynamic_Analysis-EC4899?style=for-the-badge)
+![Memory Forensics](https://img.shields.io/badge/Memory_Forensics-0EA5E9?style=for-the-badge)
+![API Hooking & Detours](https://img.shields.io/badge/API_Hooking_%26_Detours-EF4444?style=for-the-badge)
+![DLL / Code Injection](https://img.shields.io/badge/DLL_%2F_Code_Injection-DC2626?style=for-the-badge)
+![Deobfuscation & Unpacking](https://img.shields.io/badge/Deobfuscation_%26_Unpacking-F59E0B?style=for-the-badge)
+![Binary Patching](https://img.shields.io/badge/Binary_Patching-10B981?style=for-the-badge)
+![Symbolic Execution](https://img.shields.io/badge/Symbolic_Execution-6366F1?style=for-the-badge)
+![angr](https://img.shields.io/badge/angr-18181B?style=for-the-badge)
+![Unicorn Engine](https://img.shields.io/badge/Unicorn_Engine-8B5CF6?style=for-the-badge)
+![Capstone / Keystone](https://img.shields.io/badge/Capstone_%2F_Keystone-334155?style=for-the-badge)
+![Protocol Reversing](https://img.shields.io/badge/Protocol_Reversing-0284C7?style=for-the-badge)
+![Firmware Extraction](https://img.shields.io/badge/Firmware_Extraction-0D9488?style=for-the-badge)
 
 ### Frontend
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -88,6 +120,10 @@ I am a **Computer Science** student and **reverse engineer** building full-stack
 ![dnSpyEx](https://img.shields.io/badge/dnSpyEx-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![ILSpy](https://img.shields.io/badge/ILSpy-2563EB?style=for-the-badge&logo=dotnet&logoColor=white)
 ![jadx](https://img.shields.io/badge/jadx-3DDC84?style=for-the-badge&logo=android&logoColor=black)
+![ImHex](https://img.shields.io/badge/ImHex-2563EB?style=for-the-badge&logo=hex&logoColor=white)
+![010 Editor](https://img.shields.io/badge/010_Editor-374151?style=for-the-badge)
+![Cheat Engine](https://img.shields.io/badge/Cheat_Engine-1D4ED8?style=for-the-badge)
+![Process Hacker / System Informer](https://img.shields.io/badge/System_Informer-0F172A?style=for-the-badge&logo=windows&logoColor=white)
 ![Detect It Easy](https://img.shields.io/badge/Detect_It_Easy-18181B?style=for-the-badge&logo=searchengineland&logoColor=white)
 ![PE-bear](https://img.shields.io/badge/PE--bear-334155?style=for-the-badge&logo=files&logoColor=white)
 ![Binwalk](https://img.shields.io/badge/Binwalk-0D9488?style=for-the-badge&logo=linux&logoColor=white)
