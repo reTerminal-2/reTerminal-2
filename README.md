@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=transparent&height=90&section=header&text=Charlie%20Ca%C3%B1ada&fontSize=42&fontColor=ffffffdd&stroke=a855f755&strokeWidth=2&animation=twinkling&fontAlignY=55" alt="Charlie Cañada" />
+<img src="https://capsule-render.vercel.app/api?type=transparent&height=90&section=header&text=Charlie%20Ca%C3%B1ada&fontSize=42&fontColor=ffffff80&stroke=00ffff80&strokeWidth=2&animation=twinkling&fontAlignY=55" alt="Charlie Cañada" />
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=C084FC&center=true&vCenter=true&width=650&lines=Reverse+Engineer+%26+Developer;Computer+Science+%2B+AI;Binary+Analysis+%26+Systems+Engineering" alt="Typing SVG" />
