@@ -32,7 +32,7 @@ I am a **Computer Science** student and **reverse engineer** building full-stack
 
 ### Reverse Engineering & Low-Level Systems
 
-**Systems & Low-Level Languages**
+#### Systems & Low-Level Languages
 ![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
@@ -41,7 +41,7 @@ I am a **Computer Science** student and **reverse engineer** building full-stack
 ![Zig](https://img.shields.io/badge/Zig-F7A41D?style=for-the-badge&logo=zig&logoColor=black)
 ![Lua](https://img.shields.io/badge/Lua-2C2D72?style=for-the-badge&logo=lua&logoColor=white)
 
-**Architectures & Instruction Sets**
+#### Architectures & Instruction Sets
 ![x86 / x86_64](https://img.shields.io/badge/x86_%2F_x86__64-111827?style=for-the-badge&logo=intel&logoColor=white)
 ![ARM / ARM64](https://img.shields.io/badge/ARM_%2F_ARM64-0091BD?style=for-the-badge&logo=arm&logoColor=white)
 ![MIPS](https://img.shields.io/badge/MIPS-1E293B?style=for-the-badge&logo=microchip&logoColor=white)
@@ -49,7 +49,7 @@ I am a **Computer Science** student and **reverse engineer** building full-stack
 ![CIL / .NET IL](https://img.shields.io/badge/CIL_%2F_.NET_IL-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
 ![Dalvik / Smali](https://img.shields.io/badge/Dalvik_%2F_Smali-3DDC84?style=for-the-badge&logo=android&logoColor=black)
 
-**Binary Formats & OS Internals**
+#### Binary Formats & OS Internals
 ![PE32 / PE64](https://img.shields.io/badge/PE32_%2F_PE64-0078D6?style=for-the-badge&logo=windows&logoColor=white)
 ![ELF](https://img.shields.io/badge/ELF_Binaries-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![Mach-O](https://img.shields.io/badge/Mach--O-18181B?style=for-the-badge&logo=apple&logoColor=white)
@@ -57,7 +57,7 @@ I am a **Computer Science** student and **reverse engineer** building full-stack
 ![Windows Internals](https://img.shields.io/badge/Windows_Internals-0F172A?style=for-the-badge&logo=windows&logoColor=38BDF8)
 ![Linux Kernel](https://img.shields.io/badge/Linux_Kernel-1F2937?style=for-the-badge&logo=linux&logoColor=FCC624)
 
-**Reversing Techniques & Frameworks**
+#### Reversing Techniques & Frameworks
 ![Static Analysis](https://img.shields.io/badge/Static_Analysis-7C3AED?style=for-the-badge)
 ![Dynamic Analysis](https://img.shields.io/badge/Dynamic_Analysis-EC4899?style=for-the-badge)
 ![Memory Forensics](https://img.shields.io/badge/Memory_Forensics-0EA5E9?style=for-the-badge)
@@ -107,7 +107,7 @@ I am a **Computer Science** student and **reverse engineer** building full-stack
 
 ### Tools & Environments
 
-**Reverse Engineering & Binary Analysis**
+#### Reverse Engineering & Binary Analysis
 ![Ghidra](https://img.shields.io/badge/Ghidra-E53935?style=for-the-badge&logo=dragonframe&logoColor=white)
 ![IDA Pro](https://img.shields.io/badge/IDA_Pro-1E293B?style=for-the-badge&logo=hex&logoColor=38BDF8)
 ![Binary Ninja](https://img.shields.io/badge/Binary_Ninja-D9383A?style=for-the-badge&logo=binary&logoColor=white)
@@ -130,7 +130,7 @@ I am a **Computer Science** student and **reverse engineer** building full-stack
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white)
 ![CyberChef](https://img.shields.io/badge/CyberChef-2B5B84?style=for-the-badge&logo=chef&logoColor=white)
 
-**Development Environments**
+#### Development Environments
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
